@@ -1,26 +1,11 @@
 {
-  "name": "docs-combinator",
-  "version": "1.0.0",
-  "description": "A tool to combine multiple documentation configurations into one.",
-  "main": "combinator.ts",
-  "scripts": {
-    "start": "npx tsx combinator.ts"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ajh123/docs-combinator.git"
-  },
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/ajh123/docs-combinator/issues"
-  },
-  "homepage": "https://github.com/ajh123/docs-combinator#readme",
-  "devDependencies": {
-    "@types/node": "^24.2.1"
-  },
+  "name": "hono",
+  "type": "module",
   "dependencies": {
-    "tsx": "^4.20.3",
-    "zod": "^4.0.16"
+    "hono": "^4.8.9"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "typescript": "^5.8.3"
   }
 }
